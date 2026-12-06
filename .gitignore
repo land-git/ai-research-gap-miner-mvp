@@ -1,0 +1,29 @@
+# ============================================================
+# 白名单式忽略规则（2026-12-06 起生效，见 dialog.md 17:21 建仓技术决策）：
+# 本仓库只用于发布 MVP 代码与测试报告，其余文件一律不进仓库。
+# 新增需公开的文件时，必须在此处显式放行。
+# ============================================================
+
+# 默认全部忽略
+/*
+
+# 放行仓库基础文件
+!/README.md
+!/.gitignore
+
+# 放行 MVP 代码（仅以下文件；mvp/.env、mvp/data、mvp/node_modules 永不进仓库）
+!/mvp/
+/mvp/*
+!/mvp/server.js
+!/mvp/pipeline.js
+!/mvp/package.json
+!/mvp/package-lock.json
+!/mvp/public/
+/mvp/public/*
+!/mvp/public/index.html
+
+# 放行测试报告与验收清单（tests/harness 脚本与产物不进仓库）
+!/tests/
+/tests/*
+!/tests/report.md
+!/tests/acceptance.md
